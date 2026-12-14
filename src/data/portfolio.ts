@@ -87,7 +87,7 @@ export const PROFILE = {
     'https://wa.me/917981391412?text=Hi%20Sai%20Sree%20Lasya%2C%20I%20reviewed%20your%20portfolio%20and%20would%20like%20to%20connect%20with%20you.',
   linkedin: 'https://www.linkedin.com/in/saisreelasya/',
   github: 'https://github.com/KSaiSreeLasya',
-  resumeUrl: '/assets/aistudio/KOTTE_SAI_SREE_LASYA__ASSOCIATE_ENGINEER_7f0a6280.pdf',
+  resumeUrl: '/assets/aistudio/K_SAI_SREE_LASYA__ASSOCIATE_SOFTWARE___5b21b498.pdf',
   resumeFileName: 'Kotte_Sai_Sree_Lasya_Resume.pdf',
   heroImage: '/assets/aistudio/Gemini_Generated_Image_2ctnli2ctnli2ctn_af03a4e1.png',
   heroImageWebp: '/assets/aistudio/hero-portrait.webp',

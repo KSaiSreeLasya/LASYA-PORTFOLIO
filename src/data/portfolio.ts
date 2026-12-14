@@ -238,7 +238,7 @@ export const PROJECTS: ProjectItem[] = [
     imagePath: '/assets/aistudio/image_ea066e1a.png',
     imageAlt: 'Axivolt.in solar energy CRM platform displayed on a laptop screen',
     liveUrl: 'https://axivolt.in/',
-    githubUrl: 'https://github.com/KSaiSreeLasya',
+    githubUrl: 'https://github.com/KSaiSreeLasya/axivolt--1234',
   },
   {
     id: 'sree-hanuman-travels',
@@ -269,7 +269,7 @@ export const PROJECTS: ProjectItem[] = [
     imagePath: '/assets/aistudio/image_8c7bde34.png',
     imageAlt: 'Sree Hanuman Travels Kadapa booking website displayed on a laptop screen',
     liveUrl: 'https://sreehanumantravels.co.in/',
-    githubUrl: 'https://github.com/KSaiSreeLasya',
+    githubUrl: 'https://github.com/KSaiSreeLasya/travels--n1',
   },
   {
     id: 'jahnavis-kitchen',
@@ -300,7 +300,7 @@ export const PROJECTS: ProjectItem[] = [
     imagePath: '/assets/aistudio/image_3ea5cbc0.png',
     imageAlt: "Jahnavi's Kitchen cloud kitchen ordering website displayed on a laptop screen",
     liveUrl: 'https://jahnavi-s-kitchen.onrender.com/',
-    githubUrl: 'https://github.com/KSaiSreeLasya',
+    githubUrl: 'https://github.com/KSaiSreeLasya/Jahnavi-s-Kitchen',
   },
 ];
 

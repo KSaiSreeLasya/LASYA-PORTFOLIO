@@ -126,16 +126,10 @@ export function Hero() {
                 className="mt-2 font-display text-3xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight leading-[1.08] text-slate-950 dark:text-white text-balance max-w-2xl"
               >
                 {PROFILE.name}
+                <span className="block mt-3 text-base sm:text-xl lg:text-[1.3rem] font-bold tracking-tight text-blue-600 dark:text-blue-400 leading-snug">
+                  {PROFILE.title}
+                </span>
               </motion.h1>
-
-              <motion.p
-                initial={{ opacity: 0, y: 12 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.4, delay: 0.1, ease: EASE_CURVE }}
-                className="mt-3 font-display text-base sm:text-xl lg:text-[1.3rem] font-bold tracking-tight text-blue-600 dark:text-blue-400 text-balance"
-              >
-                {PROFILE.title}
-              </motion.p>
 
               <motion.p
                 initial={{ opacity: 0, y: 12 }}

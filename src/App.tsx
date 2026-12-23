@@ -37,6 +37,23 @@ export default function App() {
     document.title = isHomePath(pathname)
       ? 'Kotte Sai Sree Lasya — Python Full Stack Developer'
       : '404 — Page Not Found | Kotte Sai Sree Lasya';
+
+    const currentUrl = `${window.location.origin}${window.location.pathname}`;
+    let canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonical);
+    }
+    canonical.setAttribute('href', currentUrl);
+
+    let ogUrl = document.querySelector<HTMLMetaElement>('meta[property="og:url"]');
+    if (!ogUrl) {
+      ogUrl = document.createElement('meta');
+      ogUrl.setAttribute('property', 'og:url');
+      document.head.appendChild(ogUrl);
+    }
+    ogUrl.setAttribute('content', currentUrl);
   }, [pathname]);
 
   useEffect(() => {

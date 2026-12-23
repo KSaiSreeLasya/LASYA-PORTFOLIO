@@ -84,7 +84,7 @@ export function ProjectsSection() {
               02. Featured Works
             </p>
             <h2 className="mt-2 font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-950 dark:text-white text-balance">
-              Professional Projects
+              My Projects
             </h2>
             <p className="mt-3 text-base text-slate-600 dark:text-slate-300">
               Production CRM modules, RESTful backend services, and responsive customer-facing web applications with clear objectives, architecture flows, and deliverables.

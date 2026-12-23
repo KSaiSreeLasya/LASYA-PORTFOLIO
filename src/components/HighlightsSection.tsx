@@ -23,10 +23,10 @@ export function HighlightsSection() {
         >
           <div className="lg:col-span-5">
             <p className="text-sm font-semibold text-blue-600 dark:text-blue-400">
-              About Me
+              Backend &amp; Full-Stack Focus
             </p>
             <h2 className="mt-2 font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-950 dark:text-white text-balance">
-              Backend &amp; Full-Stack Focus
+              About Me
             </h2>
           </div>
           <p className="lg:col-span-7 text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-300">

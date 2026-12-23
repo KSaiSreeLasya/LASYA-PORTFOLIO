@@ -126,7 +126,7 @@ export function ContactSection() {
             05. Direct Connect
           </p>
           <h2 className="mt-2 font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-950 dark:text-white text-balance">
-            Let&apos;s Work Together
+            Contact Me
           </h2>
           <p className="mt-3 text-base text-slate-600 dark:text-slate-300">
             Open to Python Developer, Backend, and Full-Stack Engineering roles. Reach out directly via WhatsApp, email, or the quick inquiry form below.

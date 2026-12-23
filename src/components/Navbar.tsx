@@ -156,6 +156,13 @@ export function Navbar({ theme, onToggleTheme }: NavbarProps) {
             className="md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-[#0D1322] px-4 py-4 space-y-2 max-h-[calc(100dvh-4.25rem)] overflow-y-auto"
           >
             <nav aria-label="Mobile navigation" className="flex flex-col space-y-1">
+              <a
+                href="#about"
+                onClick={() => setMobileOpen(false)}
+                className="px-3 py-3 min-h-[44px] flex items-center text-sm font-medium rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition-colors"
+              >
+                About
+              </a>
               {NAV_LINKS.map((link) => {
                 const isActive = activeSection === link.id;
                 return (

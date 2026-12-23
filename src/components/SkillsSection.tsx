@@ -45,12 +45,12 @@ export function SkillsSection() {
             <h2 className="mt-2 font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-950 dark:text-white text-balance">
               Technical Skills
             </h2>
-            <p className="mt-3 text-base text-slate-600 dark:text-slate-300">
+            <p className="mt-3 text-base text-slate-700 dark:text-slate-200">
               Languages, backend frameworks, REST APIs, databases, tooling, and testing practices applied in production engineering.
             </p>
           </div>
 
-          <p className="text-xs sm:text-sm font-medium text-blue-600 dark:text-cyan-400 shrink-0">
+          <p className="text-sm font-medium text-blue-600 dark:text-cyan-400 shrink-0">
             Primary stack highlighted
           </p>
         </motion.div>
@@ -94,7 +94,7 @@ export function SkillsSection() {
                       <h3 className="font-display text-base sm:text-lg font-bold tracking-tight text-slate-950 dark:text-white leading-snug">
                         {category.title}
                       </h3>
-                      <p className="text-xs text-slate-500 dark:text-slate-400 leading-snug mt-0.5">
+                      <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-snug mt-0.5">
                         {category.subtitle}
                       </p>
                     </div>
@@ -117,12 +117,12 @@ export function SkillsSection() {
                         </span>
 
                         {item.primary ? (
-                          <span className="font-mono text-[11px] font-semibold text-blue-600/85 dark:text-cyan-400/85 shrink-0 mt-0.5">
+                          <span className="font-mono text-xs font-semibold text-blue-700 dark:text-cyan-300 shrink-0 mt-0.5">
                             Core
                           </span>
                         ) : (
                           <Check
-                            className="w-3.5 h-3.5 text-slate-400 dark:text-slate-500 shrink-0 mt-1"
+                            className="w-4 h-4 text-slate-500 dark:text-slate-300 shrink-0 mt-0.5"
                             aria-hidden="true"
                           />
                         )}
@@ -150,7 +150,7 @@ export function SkillsSection() {
               <h3 className="mt-2 font-display text-lg font-bold text-white">
                 Clean, Tested Delivery
               </h3>
-              <p className="mt-2.5 text-xs sm:text-sm leading-relaxed text-slate-300">
+              <p className="mt-2.5 text-sm leading-relaxed text-slate-200">
                 Focused on maintainable Python backend architecture, optimized SQL queries, and tested releases across the full SDLC.
               </p>
             </div>

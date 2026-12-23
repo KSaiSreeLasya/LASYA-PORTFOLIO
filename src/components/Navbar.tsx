@@ -190,7 +190,7 @@ export function Navbar({ theme, onToggleTheme }: NavbarProps) {
               </a>
             </nav>
 
-            <div className="pt-3 mt-2 border-t border-slate-200 dark:border-slate-800 flex flex-wrap gap-x-5 gap-y-3 px-3 text-xs text-slate-600 dark:text-slate-400">
+            <div className="pt-3 mt-2 border-t border-slate-200 dark:border-slate-800 flex flex-wrap gap-x-5 gap-y-3 px-3 text-sm text-slate-700 dark:text-slate-200">
               <button
                 type="button"
                 onClick={() => {

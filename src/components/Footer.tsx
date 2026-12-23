@@ -15,7 +15,7 @@ export function Footer({ theme, onToggleTheme }: FooterProps) {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-6">
         <nav
           aria-label="Portfolio sections"
-          className="flex flex-wrap items-center gap-x-6 gap-y-2 pb-5 border-b border-slate-200/70 dark:border-slate-800/70 text-xs font-medium text-slate-600 dark:text-slate-300"
+          className="flex flex-wrap items-center gap-x-6 gap-y-2 pb-5 border-b border-slate-200/70 dark:border-slate-800/70 text-sm font-medium text-slate-700 dark:text-slate-200"
         >
           <a
             href="#about"
@@ -68,7 +68,7 @@ export function Footer({ theme, onToggleTheme }: FooterProps) {
               <p className="font-display text-sm font-bold text-slate-900 dark:text-slate-100">
                 {PROFILE.name}
               </p>
-              <p className="mt-0.5 text-xs text-slate-600 dark:text-slate-400">
+              <p className="mt-0.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
                 &copy; {year} {PROFILE.name}. Python Full Stack Developer | Django | Flask | REST APIs | SQL.
               </p>
             </div>
@@ -76,7 +76,7 @@ export function Footer({ theme, onToggleTheme }: FooterProps) {
 
           <nav
             aria-label="Footer quick links"
-            className="flex flex-wrap items-center gap-x-6 gap-y-3 text-xs font-medium text-slate-600 dark:text-slate-300"
+            className="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm font-medium text-slate-700 dark:text-slate-200"
           >
             <button
               type="button"

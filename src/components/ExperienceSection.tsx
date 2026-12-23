@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { Award, Briefcase, CheckCircle2, GraduationCap } from 'lucide-react';
+import { Briefcase, GraduationCap } from 'lucide-react';
 import { EXPERIENCES } from '../data/portfolio';
 
 const EASE_CURVE = [0.16, 1, 0.3, 1] as const;
@@ -24,7 +24,7 @@ export function ExperienceSection() {
           <h2 className="mt-2 font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-950 dark:text-white text-balance">
             Work Experience
           </h2>
-          <p className="mt-3 text-base text-slate-600 dark:text-slate-300">
+          <p className="mt-3 text-base text-slate-700 dark:text-slate-200">
             Production backend and full-stack software engineering across CRM systems, REST APIs, SQL databases, and tested web applications.
           </p>
         </motion.div>
@@ -80,19 +80,19 @@ export function ExperienceSection() {
                     />
                   )}
 
-                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-stretch">
+                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
                     {/* Left metadata column: Role, Company, Dates, Status & Technologies Used */}
                     <div className="lg:col-span-4 min-w-0 flex flex-col justify-between gap-5 pb-5 lg:pb-0 border-b lg:border-b-0 lg:border-r border-slate-200/80 dark:border-slate-800/80 lg:pr-8">
                       <div>
-                        <div className="flex items-center gap-2 text-xs font-mono font-semibold text-slate-600 dark:text-slate-300 tabular-nums">
+                        <div className="flex items-center gap-2 text-sm font-mono font-semibold text-slate-700 dark:text-slate-200 tabular-nums">
                           {isFullTime ? (
                             <Briefcase
-                              className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400 shrink-0"
+                              className="w-4 h-4 text-blue-600 dark:text-blue-400 shrink-0"
                               aria-hidden="true"
                             />
                           ) : (
                             <GraduationCap
-                              className="w-3.5 h-3.5 text-slate-500 dark:text-slate-400 shrink-0"
+                              className="w-4 h-4 text-slate-600 dark:text-slate-300 shrink-0"
                               aria-hidden="true"
                             />
                           )}
@@ -107,15 +107,15 @@ export function ExperienceSection() {
                           {exp.company}
                         </p>
 
-                        <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
+                        <p className="mt-1 text-sm text-slate-700 dark:text-slate-200">
                           {exp.track}
                         </p>
 
                         <p
-                          className={`mt-3 font-mono text-xs font-semibold ${
+                          className={`mt-3 font-mono text-xs sm:text-sm font-semibold ${
                             isFullTime
                               ? 'text-emerald-700 dark:text-emerald-400'
-                              : 'text-slate-600 dark:text-slate-400'
+                              : 'text-slate-700 dark:text-slate-300'
                           }`}
                         >
                           {exp.employmentLabel}
@@ -124,67 +124,33 @@ export function ExperienceSection() {
 
                       {exp.technologies.length > 0 && (
                         <div className="pt-4 border-t border-slate-100 dark:border-slate-800/80">
-                          <p className="text-xs font-semibold text-slate-900 dark:text-white">
+                          <p className="text-sm font-semibold text-slate-900 dark:text-white">
                             Technologies Used
                           </p>
-                          <p className="mt-1.5 font-mono text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+                          <p className="mt-1.5 font-mono text-xs sm:text-sm leading-relaxed text-slate-700 dark:text-slate-200">
                             {exp.technologies.join(' · ')}
                           </p>
                         </div>
                       )}
                     </div>
 
-                    {/* Right column: Responsibilities separated by technical area + Achievements */}
-                    <div className="lg:col-span-8 flex flex-col justify-between space-y-6">
-                      {/* Grouped Technical Areas */}
-                      <div className="space-y-5">
-                        {exp.areas.map((group) => (
-                          <div key={group.area}>
-                            <h4 className="font-display text-sm font-bold text-slate-900 dark:text-slate-100">
-                              {group.area}
-                            </h4>
-                            <ul className="mt-2 space-y-2 text-sm sm:text-[0.9375rem] leading-relaxed text-slate-600 dark:text-slate-300 dark:tracking-[0.01em]">
-                              {group.points.map((point, idx) => (
-                                <li key={idx} className="flex items-start gap-3">
-                                  <span
-                                    aria-hidden="true"
-                                    className={`mt-2 w-1.5 h-1.5 rounded-sm shrink-0 ${
-                                      isFullTime
-                                        ? 'bg-blue-600 dark:bg-blue-400'
-                                        : 'bg-slate-400 dark:bg-slate-500'
-                                    }`}
-                                  />
-                                  <span>{point}</span>
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
-                        ))}
-                      </div>
-
-                      {/* Achievements / Measurable Impact */}
-                      {exp.achievements.length > 0 && (
-                        <div className="pt-4 border-t border-slate-100 dark:border-slate-800/80">
-                          <p className="inline-flex items-center gap-1.5 font-display text-xs sm:text-sm font-bold text-slate-900 dark:text-slate-100">
-                            <Award
-                              className="w-4 h-4 text-emerald-600 dark:text-emerald-400"
+                    {/* Right column: Concise bullets with outcomes merged in */}
+                    <div className="lg:col-span-8 flex items-center">
+                      <ul className="space-y-3.5 text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-200 dark:tracking-[0.01em]">
+                        {exp.bullets.map((point, idx) => (
+                          <li key={idx} className="flex items-start gap-3">
+                            <span
                               aria-hidden="true"
+                              className={`mt-2.5 w-1.5 h-1.5 rounded-sm shrink-0 ${
+                                isFullTime
+                                  ? 'bg-blue-600 dark:bg-blue-400'
+                                  : 'bg-slate-500 dark:bg-slate-400'
+                              }`}
                             />
-                            <span>Key Outcomes</span>
-                          </p>
-                          <ul className="mt-2.5 space-y-2 text-sm leading-relaxed text-slate-700 dark:text-slate-200">
-                            {exp.achievements.map((item, idx) => (
-                              <li key={idx} className="flex items-start gap-2.5">
-                                <CheckCircle2
-                                  className="w-4 h-4 mt-0.5 text-emerald-600 dark:text-emerald-400 shrink-0"
-                                  aria-hidden="true"
-                                />
-                                <span>{item}</span>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-                      )}
+                            <span>{point}</span>
+                          </li>
+                        ))}
+                      </ul>
                     </div>
                   </div>
                 </motion.article>

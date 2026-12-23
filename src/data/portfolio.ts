@@ -1,8 +1,3 @@
-export interface ExperienceArea {
-  area: string;
-  points: string[];
-}
-
 export interface ExperienceItem {
   id: string;
   role: string;
@@ -11,9 +6,7 @@ export interface ExperienceItem {
   employmentLabel: string;
   track: string;
   period: string;
-  location?: string;
-  areas: ExperienceArea[];
-  achievements: string[];
+  bullets: string[];
   technologies: string[];
 }
 
@@ -29,16 +22,13 @@ export interface ProjectItem {
   title: string;
   subtitle: string;
   category: Exclude<ProjectCategory, 'All'>;
-  objective: string;
   overview: string;
-  problemSolved: string;
-  keyFeatures: string[];
   contribution: string;
-  architectureFlow: ArchitectureStep[];
   techStack: string[];
   imagePath: string;
   imageAlt: string;
   liveUrl: string;
+  liveLabel?: string;
   githubUrl: string;
 }
 
@@ -68,7 +58,6 @@ export interface CertificationItem {
   title: string;
   issuer: string;
   period?: string;
-  description?: string;
 }
 
 export const PROFILE = {
@@ -77,7 +66,7 @@ export const PROFILE = {
   title: 'Python Full Stack Developer | Django | Flask | REST APIs | SQL',
   availability: 'Open to Software Development Opportunities',
   summary:
-    'Python Full Stack Developer with 1.5+ years of production experience developing CRM systems, RESTful APIs, and database-driven web applications using Python, Django, Flask, MySQL, and SQL.',
+    'Python Full Stack Developer with 1.5+ years of experience building CRM systems, REST APIs, and SQL-backed web applications in Django and Flask.',
   aboutParagraph:
     'I specialize in backend and full-stack engineering with Python, Django, and Flask—designing clean REST APIs, writing optimized MySQL and SQL queries, and maintaining reliable production CRM modules. Across my current role at Axivolt Green Energy and prior internship at Ultrakey IT Solutions, I have delivered tested, well-documented application features across the full SDLC.',
   email: 'kottesaisreelasya@gmail.com',
@@ -89,8 +78,7 @@ export const PROFILE = {
   github: 'https://github.com/KSaiSreeLasya',
   resumeUrl: '/assets/aistudio/K_SAI_SREE_LASYA__ASSOCIATE_SOFTWARE___5b21b498.pdf',
   resumeFileName: 'Kotte_Sai_Sree_Lasya_Resume.pdf',
-  heroImage: '/assets/aistudio/Gemini_Generated_Image_2ctnli2ctnli2ctn_af03a4e1.png',
-  heroImageWebp: '/assets/aistudio/hero-portrait.webp',
+  heroImage: '/assets/aistudio/image_b2982f4b.png',
   heroImageAlt: 'Transparent studio portrait of Kotte Sai Sree Lasya in an olive-green kurta',
   brandMark: '/assets/aistudio/brand-mark.webp',
 };
@@ -145,31 +133,11 @@ export const EXPERIENCES: ExperienceItem[] = [
     employmentLabel: 'Current Role · Full-Time',
     track: 'Python Full Stack Development',
     period: 'Mar 2025 – Present',
-    areas: [
-      {
-        area: 'CRM & Backend Engineering',
-        points: [
-          'Develop and maintain CRM application modules and custom information-system components using Python, Django, and Flask.',
-          'Build database-driven business workflows and RESTful backend functionality aligned with internal operational requirements.',
-        ],
-      },
-      {
-        area: 'Database & SQL Optimization',
-        points: [
-          'Author and optimize MySQL and SQL queries to support reliable data retrieval and multi-module CRM reporting.',
-        ],
-      },
-      {
-        area: 'Testing, Debugging & Documentation',
-        points: [
-          'Troubleshoot defects, debug application issues, and execute unit testing across SDLC releases.',
-          'Maintain technical documentation and leverage AI productivity tools to assist code refactoring and feature updates.',
-        ],
-      },
-    ],
-    achievements: [
-      'Delivered and maintained core CRM application modules supporting day-to-day business workflows and customer records.',
-      'Strengthened release reliability through systematic debugging, SQL query tuning, and unit test coverage.',
+    bullets: [
+      'Develop and maintain core CRM application modules supporting day-to-day business workflows and customer records using Python, Django, and Flask.',
+      'Build database-driven features and RESTful backend endpoints aligned with internal operational requirements.',
+      'Write and optimize MySQL and SQL queries to support reliable data retrieval and multi-module CRM reporting.',
+      'Strengthen release reliability through root-cause debugging, unit testing, technical documentation, and AI-assisted code refactoring across SDLC releases.',
     ],
     technologies: ['Python', 'Django', 'Flask', 'REST APIs', 'MySQL', 'SQL', 'PyTest', 'Unittest', 'GitHub'],
   },
@@ -181,22 +149,9 @@ export const EXPERIENCES: ExperienceItem[] = [
     employmentLabel: 'Internship · 6 Months',
     track: 'Python Full Stack Development',
     period: 'Oct 2024 – Mar 2025',
-    areas: [
-      {
-        area: 'Full-Stack Web Feature Development',
-        points: [
-          'Developed responsive web application features and customized modules tailored to client functional specifications.',
-        ],
-      },
-      {
-        area: 'SQL Integration & Maintenance',
-        points: [
-          'Worked across frontend and backend components, wrote SQL queries, and supported ongoing maintenance, feature updates, and bug fixes.',
-        ],
-      },
-    ],
-    achievements: [
-      'Contributed production-ready UI and backend modules across client web projects within scheduled delivery cycles.',
+    bullets: [
+      'Developed responsive web application features and customized modules tailored to client functional specifications.',
+      'Worked across frontend and backend components, wrote SQL queries, and delivered production-ready bug fixes and updates within scheduled cycles.',
     ],
     technologies: ['Python', 'SQL', 'HTML', 'CSS', 'JavaScript', 'GitHub'],
   },
@@ -212,32 +167,17 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: 'axivolt-crm',
     title: 'Axivolt.in',
-    subtitle: 'CRM Development & Maintenance',
+    subtitle: 'Website and CRM',
     category: 'CRM & Backend',
-    objective:
-      'Centralize customer data management, user access workflows, and internal operations into a maintainable CRM system.',
     overview:
-      'Custom CRM sub-systems and information-system modules engineered in Python to streamline business workflows at Axivolt Green Energy.',
-    problemSolved:
-      'Replaced disconnected operational tracking with structured, SQL-backed CRM workflows and consistent user management.',
-    keyFeatures: [
-      'Custom CRM sub-systems and information-system components',
-      'RESTful backend endpoints and user management integration',
-      'Optimized SQL queries for structured customer data handling',
-      'Defect troubleshooting and technical documentation for maintainability',
-    ],
+      'Production website and custom internal CRM built with Python to manage customer records, user access, and daily business workflows at Axivolt Green Energy.',
     contribution:
-      'Designed and assembled core CRM components, developed RESTful backend functionality, tuned SQL queries, resolved defects, and wrote technical documentation.',
-    architectureFlow: [
-      { layer: 'Frontend UI', component: 'HTML/CSS & JavaScript Views' },
-      { layer: 'API Layer', component: 'RESTful Endpoints (Django / Flask)' },
-      { layer: 'Core Logic', component: 'Python CRM Subsystems & Auth' },
-      { layer: 'Database', component: 'Optimized MySQL / SQL Schema' },
-    ],
+      'Built and maintained CRM modules, RESTful backend endpoints, and optimized SQL queries; resolved production defects and maintained technical documentation.',
     techStack: ['Python', 'Django', 'Flask', 'REST APIs', 'SQL', 'HTML/CSS', 'JavaScript'],
     imagePath: '/assets/aistudio/image_ea066e1a.png',
-    imageAlt: 'Axivolt.in solar energy CRM platform displayed on a laptop screen',
+    imageAlt: 'Axivolt.in solar energy website and CRM platform displayed on a laptop screen',
     liveUrl: 'https://axivolt.in/',
+    liveLabel: 'Visit Website',
     githubUrl: 'https://github.com/KSaiSreeLasya/axivolt--1234',
   },
   {
@@ -245,26 +185,10 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Sree Hanuman Travels, Kadapa',
     subtitle: 'Travel Website',
     category: 'Web Applications',
-    objective:
-      'Deliver a dependable, responsive web portal allowing regional travelers to explore fleet options and submit travel inquiries from any device.',
     overview:
-      'Full-stack travel and fleet showcase application built to client specifications for consistent cross-device usability.',
-    problemSolved:
-      'Gave travelers in Kadapa clear access to vehicle offerings and booking information across both desktop and mobile browsers.',
-    keyFeatures: [
-      'Responsive desktop and mobile fleet presentation',
-      'Client-specified booking and travel inquiry components',
-      'Cross-browser layout verification prior to launch',
-      'Unit-tested modules with ongoing production maintenance',
-    ],
+      'Responsive travel and fleet showcase website built to client specifications for smooth browsing and inquiries across desktop and mobile devices.',
     contribution:
-      'Built responsive full-stack web components based on client specifications, executed unit testing and cross-browser checks, and handled production code updates.',
-    architectureFlow: [
-      { layer: 'Client UI', component: 'Responsive HTML, CSS & JS' },
-      { layer: 'Routing & Logic', component: 'Python Web Handlers' },
-      { layer: 'Verification', component: 'Unit & Cross-Browser Testing' },
-      { layer: 'Deployment', component: 'Live Production Portal' },
-    ],
+      'Developed full-stack web components, performed unit testing and cross-browser checks, and handled ongoing production code updates.',
     techStack: ['Python', 'HTML', 'CSS', 'JavaScript'],
     imagePath: '/assets/aistudio/image_8c7bde34.png',
     imageAlt: 'Sree Hanuman Travels Kadapa booking website displayed on a laptop screen',
@@ -276,26 +200,10 @@ export const PROJECTS: ProjectItem[] = [
     title: "Jahnavi's Kitchen",
     subtitle: 'Cloud Kitchen Website',
     category: 'Web Applications',
-    objective:
-      'Create a direct customer-facing storefront with seamless menu browsing and integrated food-ordering workflows.',
     overview:
-      'End-to-end cloud kitchen web application featuring responsive storefront views and integrated ordering functionality.',
-    problemSolved:
-      'Simplified direct online menu discovery and order submission across mobile and desktop screens without third-party clutter.',
-    keyFeatures: [
-      'Customer-facing menu presentation and responsive UI',
-      'Integrated end-to-end ordering workflow',
-      'Consistent usability across mobile and desktop viewports',
-      'Regular feature updates and application maintenance',
-    ],
+      'Customer-facing cloud kitchen web application featuring a responsive menu storefront and integrated direct ordering workflows.',
     contribution:
-      'Engineered the customer-facing frontend and Python-backed ordering workflows end to end, ensuring responsive layout behavior and regular updates.',
-    architectureFlow: [
-      { layer: 'Storefront UI', component: 'Responsive Menu & Cart Views' },
-      { layer: 'Order Workflow', component: 'Python Backend Request Logic' },
-      { layer: 'Validation', component: 'End-to-End Ordering Checks' },
-      { layer: 'Hosting', component: 'Live Cloud Web Deployment' },
-    ],
+      'Engineered the responsive frontend and Python-backed ordering flow end to end, with regular feature updates and maintenance.',
     techStack: ['Python', 'HTML', 'CSS', 'JavaScript'],
     imagePath: '/assets/aistudio/image_3ea5cbc0.png',
     imageAlt: "Jahnavi's Kitchen cloud kitchen ordering website displayed on a laptop screen",
@@ -318,22 +226,20 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     id: 'backend',
     title: 'Backend',
-    subtitle: 'Frameworks & system design',
+    subtitle: 'Frameworks & architecture',
     items: [
       { name: 'Django', primary: true },
       { name: 'Flask', primary: true },
       { name: 'Database Architecture' },
-      { name: 'Subsystem Integration' },
     ],
   },
   {
     id: 'apis',
     title: 'APIs',
-    subtitle: 'Service interfaces & modularity',
+    subtitle: 'Service interfaces',
     items: [
       { name: 'REST APIs', primary: true },
       { name: 'API Integration' },
-      { name: 'Component Design' },
     ],
   },
   {
@@ -418,7 +324,5 @@ export const CERTIFICATIONS: CertificationItem[] = [
     id: 'be10x-ai',
     title: 'AI Tool Workshop — Microsoft Office using AI Tools',
     issuer: 'Be10x',
-    description:
-      'Leveraged AI tools to enhance productivity through task automation, insights, document formatting, text prediction, data analysis, and smart assistance.',
   },
 ];

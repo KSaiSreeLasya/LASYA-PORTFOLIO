@@ -17,16 +17,6 @@ import { triggerResumeDownload } from '../utils/downloadResume';
 
 const EASE_CURVE = [0.16, 1, 0.3, 1] as const;
 
-const HERO_STACK = [
-  '1.5+ Years Production Experience',
-  'Axivolt Green Energy',
-  'Python',
-  'Django',
-  'Flask',
-  'REST APIs',
-  'MySQL & SQL',
-];
-
 function HeroAmbientBackdrop() {
   return (
     <div
@@ -135,37 +125,10 @@ export function Hero() {
                 initial={{ opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.4, delay: 0.15, ease: EASE_CURVE }}
-                className="mt-4 text-base sm:text-[1.0625rem] leading-[1.68] text-slate-700 dark:text-slate-300 max-w-xl dark:tracking-[0.01em]"
+                className="mt-4 text-base sm:text-[1.0625rem] leading-[1.68] text-slate-700 dark:text-slate-200 max-w-xl dark:tracking-[0.01em]"
               >
                 {PROFILE.summary}
               </motion.p>
-
-              {/* 5-Second Experience & Core Stack Summary */}
-              <motion.div
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.4, delay: 0.2, ease: EASE_CURVE }}
-                className="mt-5 font-mono text-xs sm:text-[0.8125rem] text-slate-600 dark:text-slate-300 flex flex-wrap items-center gap-x-2.5 gap-y-1.5"
-              >
-                {HERO_STACK.map((item, idx) => (
-                  <span key={item} className="inline-flex items-center gap-2.5">
-                    <span
-                      className={
-                        idx < 2
-                          ? 'text-blue-600 dark:text-blue-400 font-semibold'
-                          : 'text-slate-800 dark:text-slate-200 font-medium'
-                      }
-                    >
-                      {item}
-                    </span>
-                    {idx < HERO_STACK.length - 1 && (
-                      <span aria-hidden="true" className="text-slate-400 dark:text-slate-600">
-                        ·
-                      </span>
-                    )}
-                  </span>
-                ))}
-              </motion.div>
 
               {/* Primary CTAs */}
               <motion.div
@@ -238,7 +201,7 @@ export function Hero() {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.4, delay: 0.3, ease: EASE_CURVE }}
-              className="mt-8 pt-6 border-t border-slate-200/80 dark:border-slate-800/80 flex flex-wrap xl:flex-nowrap items-center gap-x-5 gap-y-3 text-[13px] sm:text-sm font-medium text-slate-600 dark:text-slate-300"
+              className="mt-8 pt-6 border-t border-slate-200/80 dark:border-slate-800/80 flex flex-wrap xl:flex-nowrap items-center gap-x-5 gap-y-3 text-sm font-medium text-slate-700 dark:text-slate-200"
             >
               <a
                 href={PROFILE.linkedin}
@@ -289,21 +252,18 @@ export function Hero() {
               {/* Rounded-Rectangle Container with Transparent Background, Subtle Cyan Border & Soft Glow */}
               <div className="group w-full aspect-[3/4] rounded-[28px] overflow-hidden border-[1.5px] border-cyan-500/40 dark:border-cyan-400/40 bg-transparent shadow-[0_0_28px_-6px_rgba(6,182,212,0.18),0_20px_44px_-14px_rgba(37,99,235,0.18)] dark:shadow-[0_0_32px_-6px_rgba(6,182,212,0.24),0_22px_50px_-14px_rgba(37,99,235,0.28)]">
                 {!imageError ? (
-                  <picture className="block w-full h-full">
-                    <source srcSet={PROFILE.heroImageWebp} type="image/webp" />
-                    <img
-                      src={PROFILE.heroImage}
-                      alt={PROFILE.heroImageAlt}
-                      width={864}
-                      height={1152}
-                      loading="eager"
-                      decoding="async"
-                      fetchPriority="high"
-                      referrerPolicy="no-referrer"
-                      onError={() => setImageError(true)}
-                      className="w-full h-full object-contain object-[center_bottom] origin-bottom transition-transform duration-300 ease-out group-hover:scale-[1.02]"
-                    />
-                  </picture>
+                  <img
+                    src={PROFILE.heroImage}
+                    alt={PROFILE.heroImageAlt}
+                    width={1113}
+                    height={1414}
+                    loading="eager"
+                    decoding="async"
+                    fetchPriority="high"
+                    referrerPolicy="no-referrer"
+                    onError={() => setImageError(true)}
+                    className="w-full h-full object-contain object-[center_bottom] origin-bottom transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+                  />
                 ) : (
                   <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-gradient-to-br from-slate-100 via-slate-50 to-blue-50 dark:from-slate-900 dark:via-slate-900 dark:to-slate-800">
                     <Terminal
@@ -346,10 +306,10 @@ export function Hero() {
         <div className="mt-12 flex justify-center">
           <a
             href="#about"
-            className="inline-flex items-center gap-2 text-xs font-medium text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors py-2 px-3 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600"
+            className="inline-flex items-center gap-2 text-sm font-medium text-slate-700 dark:text-slate-200 hover:text-blue-600 dark:hover:text-blue-400 transition-colors py-2 px-3 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600"
           >
             <span>About &amp; Core Focus</span>
-            <ArrowDown className="w-3.5 h-3.5" aria-hidden="true" />
+            <ArrowDown className="w-4 h-4" aria-hidden="true" />
           </a>
         </div>
       </div>

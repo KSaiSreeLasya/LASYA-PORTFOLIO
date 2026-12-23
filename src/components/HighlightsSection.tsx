@@ -29,7 +29,7 @@ export function HighlightsSection() {
               About Me
             </h2>
           </div>
-          <p className="lg:col-span-7 text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-300">
+          <p className="lg:col-span-7 text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-200">
             {PROFILE.aboutParagraph}
           </p>
         </motion.div>
@@ -73,7 +73,7 @@ export function HighlightsSection() {
                   </p>
                 </div>
 
-                <p className="mt-3 text-xs sm:text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                <p className="mt-3 text-xs sm:text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                   {metric.detail}
                 </p>
               </motion.div>
@@ -99,7 +99,7 @@ export function HighlightsSection() {
               <p className="font-display text-sm font-bold text-slate-900 dark:text-slate-100">
                 {item.title}
               </p>
-              <p className="mt-1.5 text-xs sm:text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+              <p className="mt-1.5 text-xs sm:text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                 {item.description}
               </p>
             </motion.div>

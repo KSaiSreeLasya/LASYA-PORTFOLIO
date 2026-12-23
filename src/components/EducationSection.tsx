@@ -58,13 +58,13 @@ export function EducationSection() {
                     <h4 className="font-display text-base sm:text-lg font-bold text-slate-900 dark:text-white">
                       {edu.degree}
                     </h4>
-                    <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+                    <p className="mt-1 text-sm text-slate-700 dark:text-slate-200">
                       {edu.institution}
                     </p>
                   </div>
 
                   <div className="sm:text-right shrink-0">
-                    <p className="font-mono text-xs text-slate-500 dark:text-slate-400 tabular-nums">
+                    <p className="font-mono text-xs sm:text-sm text-slate-700 dark:text-slate-200 tabular-nums">
                       {edu.period}
                     </p>
                     <p className="mt-1 font-mono text-sm font-semibold text-blue-600 dark:text-blue-400 tabular-nums">
@@ -100,9 +100,9 @@ export function EducationSection() {
                   ease: EASE_CURVE,
                 }}
                 whileHover={{ y: -3 }}
-                className="p-6 rounded-2xl bg-white dark:bg-[#0D1322] border border-slate-200 dark:border-slate-800 hover:border-blue-500/40 dark:hover:border-blue-400/40 transition-colors duration-150"
+                className="p-5 sm:p-6 rounded-2xl bg-white dark:bg-[#0D1322] border border-slate-200 dark:border-slate-800 hover:border-blue-500/40 dark:hover:border-blue-400/40 transition-colors duration-150"
               >
-                <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+                <div className="flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm text-slate-700 dark:text-slate-200">
                   <span className="font-semibold text-blue-600 dark:text-blue-400">
                     {cert.issuer}
                   </span>
@@ -111,15 +111,9 @@ export function EducationSection() {
                   )}
                 </div>
 
-                <h4 className="mt-2 font-display text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+                <h4 className="mt-1.5 font-display text-base sm:text-lg font-bold text-slate-900 dark:text-white">
                   {cert.title}
                 </h4>
-
-                {cert.description && (
-                  <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300 dark:tracking-[0.01em]">
-                    {cert.description}
-                  </p>
-                )}
               </motion.article>
             ))}
           </div>
